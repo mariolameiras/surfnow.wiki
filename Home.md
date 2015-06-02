@@ -16,6 +16,8 @@ Parameters:
 - Wave height
 - Period
 - http://www.surfertoday.com/surfing/9116-the-importance-of-swell-period-in-surfing
+- http://pt.surf-forecast.com/breaks/Ofir/tides/latest
+- http://pt.windfinder.com/tide/ofir 
 
 
 
