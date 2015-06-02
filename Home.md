@@ -15,7 +15,7 @@ Parameters:
 - Swell (Maré) Ideal meia maré a subir
 - Wave height
 - Period
--
+- http://www.surfertoday.com/surfing/9116-the-importance-of-swell-period-in-surfing
 
 
 
