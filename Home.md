@@ -33,3 +33,11 @@ User Feedback:
 - Stars
 - Photos ?
 
+
+
+Caching
+-------
+
+Caching for RestFull webservices
+
+https://github.com/golang/groupcache
