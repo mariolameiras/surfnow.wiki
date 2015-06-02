@@ -41,3 +41,5 @@ Caching
 Caching for RestFull webservices
 
 https://github.com/golang/groupcache
+
+https://github.com/avelino/awesome-go
