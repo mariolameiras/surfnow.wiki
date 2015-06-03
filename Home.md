@@ -19,6 +19,9 @@ Parameters:
 - http://pt.surf-forecast.com/breaks/Ofir/tides/latest
 - http://pt.windfinder.com/tide/ofir 
 
+API:
+
+http://magicseaweed.com/developer/forecast-api
 
 
 Indicadores:
