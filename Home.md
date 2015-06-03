@@ -23,6 +23,9 @@ API:
 
 http://magicseaweed.com/developer/forecast-api
 
+https://developer.worldweatheronline.com/
+
+
 
 Indicadores:
 -------
